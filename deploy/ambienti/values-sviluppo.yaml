@@ -1,6 +1,6 @@
 image:
   tag: "0.5.0"
 
-replicaCount: 2
+replicaCount: 5
 
 appEnv: sviluppo
