@@ -2,7 +2,7 @@ image:
   repository: ghcr.io/formistake/devops-lab-app
   tag: "0.1.0"
 
-replicaCount: 2
+replicaCount: 5
 
 appEnv: sviluppo
 
